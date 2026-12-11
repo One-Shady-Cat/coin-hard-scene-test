@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-01\\028-hazard-fc263-installed",
+ "build": "fc263-installed",
+ "family": "fc263",
+ "case": "hazard",
+ "features": "hazard",
+ "pipeline": null,
+ "case_name": "hazard"
+}

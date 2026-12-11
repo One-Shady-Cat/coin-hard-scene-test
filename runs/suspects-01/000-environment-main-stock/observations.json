@@ -1,0 +1,75 @@
+{
+ "schema": "hardscene-observation/1",
+ "spec": {
+  "env": {},
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\suspects-01\\000-environment-main-stock",
+  "build": "main-stock",
+  "family": "main",
+  "case": "environment",
+  "features": "environment",
+  "pipeline": null,
+  "case_name": "environment"
+ },
+ "freecad_version": [
+  "27",
+  "1",
+  "0",
+  "20261110 (Git shallow)",
+  "git://github.com/FreeCAD/FreeCAD.git",
+  "2026/11/10 10:22:59",
+  "HEAD",
+  "0f6000ab21da69e8cb6725d19b3b3849a0aa9b0d"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "features": {
+  "environment": {
+   "built": true
+  }
+ },
+ "steps": [
+  "start",
+  "document and camera",
+  "scene added",
+  "initial frames",
+  "interaction",
+  "captured",
+  "done"
+ ],
+ "coin_dll": "F:\\fc-linkicon\\build\\bin\\Coin4.dll",
+ "coin_sha256": "36a69c14cf34613603aa7448e74a5a6bf012cae988592ef8cebfef6b9ea67b09",
+ "types": {
+  "ShadowGroup": true,
+  "ShadowDirectionalLight": true,
+  "SceneTexture2": true,
+  "Annotation": true
+ },
+ "frames_initial_ms": [
+  17.021099920384586,
+  16.55109995044768,
+  0.45980000868439674,
+  32.79820003081113,
+  215.83210001699626
+ ],
+ "frames_after_ms": [
+  0.02310005947947502,
+  0.008999952115118504,
+  0.006200047209858894,
+  0.005799927748739719,
+  0.005500041879713535,
+  0.005700043402612209,
+  0.006199930794537067,
+  0.005800044164061546,
+  0.005699926987290382,
+  0.005900044925510883
+ ],
+ "viewport": {
+  "logical": [
+   1100,
+   604
+  ],
+  "dpr": 1.0
+ },
+ "image_saved": true,
+ "saveImage_ok": true,
+ "complete": true
+}

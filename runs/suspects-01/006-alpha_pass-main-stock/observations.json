@@ -1,0 +1,75 @@
+{
+ "schema": "hardscene-observation/1",
+ "spec": {
+  "env": {},
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\suspects-01\\006-alpha_pass-main-stock",
+  "build": "main-stock",
+  "family": "main",
+  "case": "alpha_pass",
+  "features": "alpha_pass",
+  "pipeline": null,
+  "case_name": "alpha_pass"
+ },
+ "freecad_version": [
+  "27",
+  "1",
+  "0",
+  "20261110 (Git shallow)",
+  "git://github.com/FreeCAD/FreeCAD.git",
+  "2026/11/10 10:22:59",
+  "HEAD",
+  "0f6000ab21da69e8cb6725d19b3b3849a0aa9b0d"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "features": {
+  "alpha_pass": {
+   "built": true
+  }
+ },
+ "steps": [
+  "start",
+  "document and camera",
+  "scene added",
+  "initial frames",
+  "interaction",
+  "captured",
+  "done"
+ ],
+ "coin_dll": "F:\\fc-linkicon\\build\\bin\\Coin4.dll",
+ "coin_sha256": "36a69c14cf34613603aa7448e74a5a6bf012cae988592ef8cebfef6b9ea67b09",
+ "types": {
+  "ShadowGroup": true,
+  "ShadowDirectionalLight": true,
+  "SceneTexture2": true,
+  "Annotation": true
+ },
+ "frames_initial_ms": [
+  0.012199976481497288,
+  0.0075999414548277855,
+  0.005900044925510883,
+  0.005299923941493034,
+  0.004800036549568176
+ ],
+ "frames_after_ms": [
+  16.209700028412044,
+  0.0564999645575881,
+  0.01300009898841381,
+  0.006199930794537067,
+  0.004800036549568176,
+  0.004500034265220165,
+  0.005199923180043697,
+  0.004600035026669502,
+  0.004400033503770828,
+  0.004199915565550327
+ ],
+ "viewport": {
+  "logical": [
+   1100,
+   604
+  ],
+  "dpr": 1.0
+ },
+ "image_saved": true,
+ "saveImage_ok": true,
+ "complete": true
+}

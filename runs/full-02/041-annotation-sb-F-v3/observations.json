@@ -1,0 +1,74 @@
+{
+ "schema": "hardscene-observation/1",
+ "spec": {
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\041-annotation-sb-F-v3",
+  "build": "sb-F-v3",
+  "family": "sandbox",
+  "case": "annotation",
+  "features": "annotation",
+  "pipeline": null,
+  "case_name": "annotation"
+ },
+ "freecad_version": [
+  "1",
+  "1",
+  "4",
+  "20260928 (Git shallow)",
+  "Unknown",
+  "2026/09/28 13:46:34",
+  "(HEAD detached at 4fd3bf320)",
+  "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "features": {
+  "annotation": {
+   "built": true
+  }
+ },
+ "steps": [
+  "start",
+  "document and camera",
+  "scene added",
+  "initial frames",
+  "interaction",
+  "captured",
+  "done"
+ ],
+ "coin_dll": "D:\\FreeCAD-coin-sandbox\\F-pr833-multiunit-v3\\bin\\Coin4.dll",
+ "coin_sha256": "b4ea5598f73e639cd37b8cd67fa7be94f04f888e42bc497af1ddf8aeaebc39cd",
+ "types": {
+  "ShadowGroup": true,
+  "ShadowDirectionalLight": true,
+  "SceneTexture2": true,
+  "Annotation": true
+ },
+ "frames_initial_ms": [
+  17.21940003335476,
+  16.84900000691414,
+  17.1587000368163,
+  232.4408000567928,
+  16.584599972702563
+ ],
+ "frames_after_ms": [
+  16.689699958078563,
+  15.966700040735304,
+  17.805299954488873,
+  16.01459993980825,
+  16.18380006402731,
+  16.699899919331074,
+  16.96590008214116,
+  16.40299998689443,
+  16.961599932983518,
+  17.018600017763674
+ ],
+ "viewport": {
+  "logical": [
+   1100,
+   610
+  ],
+  "dpr": 1.0
+ },
+ "image_saved": true,
+ "saveImage_ok": true,
+ "complete": true
+}

@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\065-all_hazard-sb-A-coin403",
+ "build": "sb-A-coin403",
+ "family": "sandbox",
+ "case": "shadow,hazard,annotation,textured",
+ "features": "shadow,hazard,annotation,textured",
+ "pipeline": null,
+ "case_name": "all_hazard"
+}

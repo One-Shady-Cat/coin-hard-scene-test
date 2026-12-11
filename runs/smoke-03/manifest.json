@@ -1,0 +1,14 @@
+{
+ "label": "smoke-03",
+ "builds": {
+  "main-stock": {
+   "python": "F:/fc-linkicon/build/bin/python.exe",
+   "family": "main"
+  }
+ },
+ "cases": {
+  "all_safe": "shadow,scene_tex,annotation,textured",
+  "all_hazard": "shadow,hazard,annotation,textured"
+ },
+ "probe": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\probe.py"
+}

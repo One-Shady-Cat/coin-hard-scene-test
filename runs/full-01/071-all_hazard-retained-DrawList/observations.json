@@ -1,0 +1,86 @@
+{
+ "schema": "hardscene-observation/1",
+ "spec": {
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-01\\071-all_hazard-retained-DrawList",
+  "build": "retained",
+  "family": "retained",
+  "case": "shadow,hazard,annotation,textured",
+  "features": "shadow,hazard,annotation,textured",
+  "pipeline": "DrawList",
+  "case_name": "all_hazard"
+ },
+ "freecad_version": [
+  "26",
+  "3",
+  "0",
+  "Unknown",
+  "Unknown",
+  "Unknown"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "features": {
+  "shadow": {
+   "built": true
+  },
+  "hazard": {
+   "built": true
+  },
+  "annotation": {
+   "built": true
+  },
+  "textured": {
+   "built": true
+  }
+ },
+ "steps": [
+  "start",
+  "document and camera",
+  "scene added",
+  "initial frames",
+  "interaction",
+  "captured",
+  "done"
+ ],
+ "coin_dll": "F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\bin\\Coin4.dll",
+ "coin_sha256": "ea7b8f5d9c33fcbd71b50da9681ba35016ed405c39c5b8cf280f07a4294ee605",
+ "pipeline": {
+  "requested": "DrawList",
+  "available": true,
+  "active": "DrawList"
+ },
+ "types": {
+  "ShadowGroup": true,
+  "ShadowDirectionalLight": true,
+  "SceneTexture2": true,
+  "Annotation": true
+ },
+ "frames_initial_ms": [
+  19.47739999741316,
+  246.60059995949268,
+  17.822499969042838,
+  15.51669999025762,
+  0.05380006041377783
+ ],
+ "frames_after_ms": [
+  15.19079995341599,
+  0.02650008536875248,
+  0.0077999429777264595,
+  0.006600050255656242,
+  0.006299931555986404,
+  0.00600004568696022,
+  0.0068999361246824265,
+  0.006200047209858894,
+  0.006199930794537067,
+  0.006300047971308231
+ ],
+ "viewport": {
+  "logical": [
+   1100,
+   604
+  ],
+  "dpr": 1.0
+ },
+ "image_saved": true,
+ "saveImage_ok": true,
+ "complete": true
+}

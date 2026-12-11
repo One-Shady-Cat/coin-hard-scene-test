@@ -1,0 +1,77 @@
+{
+ "schema": "hardscene-observation/1",
+ "spec": {
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\026-scene_tex-retained-DrawList",
+  "build": "retained",
+  "family": "retained",
+  "case": "scene_tex",
+  "features": "scene_tex",
+  "pipeline": "DrawList",
+  "case_name": "scene_tex"
+ },
+ "freecad_version": [
+  "26",
+  "3",
+  "0",
+  "Unknown",
+  "Unknown",
+  "Unknown"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "features": {
+  "scene_tex": {
+   "built": true
+  }
+ },
+ "steps": [
+  "start",
+  "document and camera",
+  "scene added",
+  "initial frames",
+  "interaction",
+  "captured",
+  "done"
+ ],
+ "coin_dll": "F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\bin\\Coin4.dll",
+ "coin_sha256": "ea7b8f5d9c33fcbd71b50da9681ba35016ed405c39c5b8cf280f07a4294ee605",
+ "pipeline": {
+  "requested": "DrawList",
+  "available": true,
+  "active": "DrawList"
+ },
+ "types": {
+  "ShadowGroup": true,
+  "ShadowDirectionalLight": true,
+  "SceneTexture2": true,
+  "Annotation": true
+ },
+ "frames_initial_ms": [
+  0.011400086805224419,
+  0.007400056347250938,
+  0.005100038833916187,
+  0.004900037311017513,
+  0.004900037311017513
+ ],
+ "frames_after_ms": [
+  0.023900065571069717,
+  0.008399947546422482,
+  0.007400056347250938,
+  0.006499933078885078,
+  0.006100046448409557,
+  0.0065999338403344154,
+  0.006800051778554916,
+  0.006500049494206905,
+  0.006299931555986404,
+  0.006100046448409557
+ ],
+ "viewport": {
+  "logical": [
+   1100,
+   604
+  ],
+  "dpr": 1.0
+ },
+ "image_saved": true,
+ "saveImage_ok": true,
+ "complete": true
+}

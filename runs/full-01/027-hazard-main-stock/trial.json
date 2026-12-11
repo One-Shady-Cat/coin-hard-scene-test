@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-01\\027-hazard-main-stock",
+ "build": "main-stock",
+ "family": "main",
+ "case": "hazard",
+ "features": "hazard",
+ "pipeline": null,
+ "case_name": "hazard"
+}

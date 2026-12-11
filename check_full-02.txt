@@ -1,0 +1,74 @@
+PASS        000-base-main-stock                          SIM Coin 4.0.10  
+PASS        001-base-fc263-installed                     SIM Coin 4.0.10  [crash at exit] 
+PASS        002-base-sb-A-coin403                        SIM Coin 4.0.3   
+PASS        003-base-sb-B-master                         SIM Coin 4.0.10  diff 0.0000 vs 002-base-sb-A-coin403
+PASS        004-base-sb-C-pr833                          SIM Coin 4.0.10  diff 0.0000 vs 002-base-sb-A-coin403
+PASS        005-base-sb-F-v3                             SIM Coin 4.0.10  diff 0.0000 vs 002-base-sb-A-coin403
+PASS        006-base-sb-W2-codex                         SIM Coin 4.0.10  [crash at exit] 
+PASS        007-base-retained-LegacyGL                   SIM Coin 4.0.10  
+PASS        008-base-retained-DrawList                   SIM Coin 4.0.10  diff 0.0024 vs 007-base-retained-LegacyGL
+PASS        009-shadow-main-stock                        SIM Coin 4.0.10  
+PASS        010-shadow-fc263-installed                   SIM Coin 4.0.10  [crash at exit] 
+PASS        011-shadow-sb-A-coin403                      SIM Coin 4.0.3   
+PASS        012-shadow-sb-B-master                       SIM Coin 4.0.10  diff 0.0001 vs 011-shadow-sb-A-coin403
+PASS        013-shadow-sb-C-pr833                        SIM Coin 4.0.10  diff 0.0001 vs 011-shadow-sb-A-coin403
+PASS        014-shadow-sb-F-v3                           SIM Coin 4.0.10  diff 0.0001 vs 011-shadow-sb-A-coin403
+PASS        015-shadow-sb-W2-codex                       SIM Coin 4.0.10  [crash at exit] 
+PASS        016-shadow-retained-LegacyGL                 SIM Coin 4.0.10  
+FAIL        017-shadow-retained-DrawList                 SIM Coin 4.0.10    shadow: no shadow on the ground (dark fraction 0.0000)
+PASS        018-scene_tex-main-stock                     SIM Coin 4.0.10  
+PASS        019-scene_tex-fc263-installed                SIM Coin 4.0.10  [crash at exit] 
+PASS        020-scene_tex-sb-A-coin403                   SIM Coin 4.0.3   
+PASS        021-scene_tex-sb-B-master                    SIM Coin 4.0.10  diff 0.0000 vs 020-scene_tex-sb-A-coin403
+PASS        022-scene_tex-sb-C-pr833                     SIM Coin 4.0.10  diff 0.0000 vs 020-scene_tex-sb-A-coin403
+PASS        023-scene_tex-sb-F-v3                        SIM Coin 4.0.10  diff 0.0000 vs 020-scene_tex-sb-A-coin403
+PASS        024-scene_tex-sb-W2-codex                    SIM Coin 4.0.10  [crash at exit] 
+PASS        025-scene_tex-retained-LegacyGL              SIM Coin 4.0.10  
+FAIL        026-scene_tex-retained-DrawList              SIM Coin 4.0.10    scene texture: 0 green pixels
+PASS        027-hazard-main-stock                        SIM Coin 4.0.10  
+PASS        028-hazard-fc263-installed                   SIM Coin 4.0.10  [crash at exit] 
+PASS        029-hazard-sb-A-coin403                      SIM Coin 4.0.3   
+PASS        030-hazard-sb-B-master                       SIM Coin 4.0.10  diff 0.0000 vs 029-hazard-sb-A-coin403
+PASS        031-hazard-sb-C-pr833                        SIM Coin 4.0.10  diff 0.0000 vs 029-hazard-sb-A-coin403
+PASS        032-hazard-sb-F-v3                           SIM Coin 4.0.10  diff 0.0000 vs 029-hazard-sb-A-coin403
+PASS        033-hazard-sb-W2-codex                       SIM Coin 4.0.10  [crash at exit] 
+PASS        034-hazard-retained-LegacyGL                 SIM Coin 4.0.10  
+FAIL        035-hazard-retained-DrawList                 SIM Coin 4.0.10    scene texture: 0 green pixels | hazard: annotation inside the texture pass not drawn (0 cyan pixels)
+PASS        036-annotation-main-stock                    SIM Coin 4.0.10  
+PASS        037-annotation-fc263-installed               SIM Coin 4.0.10  [crash at exit] 
+PASS        038-annotation-sb-A-coin403                  SIM Coin 4.0.3   
+PASS        039-annotation-sb-B-master                   SIM Coin 4.0.10  diff 0.0000 vs 038-annotation-sb-A-coin403
+PASS        040-annotation-sb-C-pr833                    SIM Coin 4.0.10  diff 0.0000 vs 038-annotation-sb-A-coin403
+PASS        041-annotation-sb-F-v3                       SIM Coin 4.0.10  diff 0.0000 vs 038-annotation-sb-A-coin403
+PASS        042-annotation-sb-W2-codex                   SIM Coin 4.0.10  [crash at exit] 
+PASS        043-annotation-retained-LegacyGL             SIM Coin 4.0.10  
+FAIL        044-annotation-retained-DrawList             SIM Coin 4.0.10    annotation: not drawn on top (0 orange pixels)
+PASS        045-textured-main-stock                      SIM Coin 4.0.10  
+PASS        046-textured-fc263-installed                 SIM Coin 4.0.10  [crash at exit] 
+PASS        047-textured-sb-A-coin403                    SIM Coin 4.0.3   
+PASS        048-textured-sb-B-master                     SIM Coin 4.0.10  diff 0.0000 vs 047-textured-sb-A-coin403
+PASS        049-textured-sb-C-pr833                      SIM Coin 4.0.10  diff 0.0000 vs 047-textured-sb-A-coin403
+PASS        050-textured-sb-F-v3                         SIM Coin 4.0.10  diff 0.0000 vs 047-textured-sb-A-coin403
+PASS        051-textured-sb-W2-codex                     SIM Coin 4.0.10  [crash at exit] 
+PASS        052-textured-retained-LegacyGL               SIM Coin 4.0.10  
+FAIL        053-textured-retained-DrawList               SIM Coin 4.0.10    texture: checker blurred (8093 blended purple pixels; textureQuality 0.1 asks for sharp squares)
+PASS        054-all_safe-main-stock                      SIM Coin 4.0.10  
+PASS        055-all_safe-fc263-installed                 SIM Coin 4.0.10  [crash at exit] 
+PASS        056-all_safe-sb-A-coin403                    SIM Coin 4.0.3   
+PASS        057-all_safe-sb-B-master                     SIM Coin 4.0.10  diff 0.0001 vs 056-all_safe-sb-A-coin403
+PASS        058-all_safe-sb-C-pr833                      SIM Coin 4.0.10  diff 0.0001 vs 056-all_safe-sb-A-coin403
+PASS        059-all_safe-sb-F-v3                         SIM Coin 4.0.10  diff 0.0001 vs 056-all_safe-sb-A-coin403
+PASS        060-all_safe-sb-W2-codex                     SIM Coin 4.0.10  [crash at exit] 
+PASS        061-all_safe-retained-LegacyGL               SIM Coin 4.0.10  
+FAIL        062-all_safe-retained-DrawList               SIM Coin 4.0.10    shadow: no shadow on the ground (dark fraction 0.0000) | scene texture: 0 green pixels | annotation: not drawn on top (0 orange pixels) | texture: checker blurred (8093 blended purple pixels; textureQuality 0.1 asks for 
+PASS        063-all_hazard-main-stock                    SIM Coin 4.0.10  
+PASS        064-all_hazard-fc263-installed               SIM Coin 4.0.10  [crash at exit] 
+PASS        065-all_hazard-sb-A-coin403                  SIM Coin 4.0.3   
+PASS        066-all_hazard-sb-B-master                   SIM Coin 4.0.10  diff 0.0001 vs 065-all_hazard-sb-A-coin403
+PASS        067-all_hazard-sb-C-pr833                    SIM Coin 4.0.10  diff 0.0001 vs 065-all_hazard-sb-A-coin403
+PASS        068-all_hazard-sb-F-v3                       SIM Coin 4.0.10  diff 0.0001 vs 065-all_hazard-sb-A-coin403
+PASS        069-all_hazard-sb-W2-codex                   SIM Coin 4.0.10  [crash at exit] 
+PASS        070-all_hazard-retained-LegacyGL             SIM Coin 4.0.10  
+FAIL        071-all_hazard-retained-DrawList             SIM Coin 4.0.10    shadow: no shadow on the ground (dark fraction 0.0000) | scene texture: 0 green pixels | hazard: annotation inside the texture pass not drawn (0 cyan pixels) | annotation: not drawn on top (0 orange pixels) | texture: ch
+REGRESSIONS: ['017-shadow-retained-DrawList: FAIL where 016-shadow-retained-LegacyGL is PASS', '026-scene_tex-retained-DrawList: FAIL where 025-scene_tex-retained-LegacyGL is PASS', '035-hazard-retained-DrawList: FAIL where 034-hazard-retained-LegacyGL is PASS', '044-annotation-retained-DrawList: FAIL where 043-annotation-retained-LegacyGL is PASS', '053-textured-retained-DrawList: FAIL where 052-textured-retained-LegacyGL is PASS', '062-all_safe-retained-DrawList: FAIL where 061-all_safe-retained-LegacyGL is PASS', '071-all_hazard-retained-DrawList: FAIL where 070-all_hazard-retained-LegacyGL is PASS']
+OVERALL FAIL

@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-01\\040-annotation-sb-C-pr833",
+ "build": "sb-C-pr833",
+ "family": "sandbox",
+ "case": "annotation",
+ "features": "annotation",
+ "pipeline": null,
+ "case_name": "annotation"
+}

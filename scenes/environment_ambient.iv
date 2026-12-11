@@ -1,0 +1,12 @@
+#Inventor V2.1 ascii
+# Hard-scene case "environment_ambient" (stock Coin nodes). Expected: a MAGENTA quad (ambient-only material lit by SoEnvironment ambient 1,0,1). DrawList draws it dark grey.
+Separator {
+OrthographicCamera { position 0 0 500 orientation 0 0 1 0 nearDistance 1 farDistance 2000 focalDistance 500 height 150 }
+DirectionalLight { direction 0 0 -1 }
+Separator {
+  Environment { ambientIntensity 1  ambientColor 1 0 1 }
+  Material { ambientColor 1 1 1  diffuseColor 0 0 0  specularColor 0 0 0  emissiveColor 0 0 0 }
+  Coordinate3 { point [ -95 25 1, -70 25 1, -70 50 1, -95 50 1 ] }
+  IndexedFaceSet { coordIndex [ 0, 1, 2, 3, -1 ] }
+}
+}

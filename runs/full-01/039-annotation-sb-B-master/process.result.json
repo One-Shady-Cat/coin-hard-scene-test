@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "argv": [
+    "D:\\FreeCAD-coin-sandbox\\B-master-cd6377b\\bin\\python.exe",
+    "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\probe.py"
+  ],
+  "cwd": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10",
+  "outcome": "SUCCESS",
+  "exit_code": 0,
+  "timed_out": false,
+  "log_limit": false,
+  "resource_limit_messages": [],
+  "timeout_seconds": 240,
+  "max_job_memory_bytes": 4294967296,
+  "active_process_limit": 64,
+  "max_combined_log_bytes": 8388608,
+  "show_window": true,
+  "captured_stdout_bytes": 0,
+  "captured_stderr_bytes": 174,
+  "cleanup": {
+    "job_closed": true,
+    "direct_process_signaled": true,
+    "active_job_processes_after_termination": 0,
+    "handles_closed": true,
+    "boundary": "Windows Job Object; no breakaway permission; shared host is not a security sandbox."
+  },
+  "process_id": 44464,
+  "peak_job_memory_bytes": 726192128,
+  "elapsed_seconds": 4.126425
+}

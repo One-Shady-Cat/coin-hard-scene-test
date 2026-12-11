@@ -1,0 +1,15 @@
+#Inventor V2.1 ascii
+# Hard-scene case "shadow" (stock Coin nodes). Expected: see FIX_TARGETS.md.
+Separator {
+OrthographicCamera { position 0 0 500 orientation 0 0 1 0 nearDistance 1 farDistance 2000 focalDistance 500 height 150 }
+DirectionalLight { direction 0 0 -1 }
+
+ShadowGroup {
+  isActive TRUE  quality 1  precision 0.6
+  ShadowDirectionalLight { direction 1 0 -1  intensity 1 }
+  Separator { Material { diffuseColor 0.95 0.85 0.10 } Translation { translation 0 0 -0.5 }
+              Cube { width 200 height 120 depth 1 } }
+  Separator { Material { diffuseColor 0.45 0.45 0.45 } Translation { translation -50 0 40 }
+              Cube { width 20 height 20 depth 20 } }
+}
+}

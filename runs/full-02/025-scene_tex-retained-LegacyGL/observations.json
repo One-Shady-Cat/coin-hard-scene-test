@@ -1,0 +1,77 @@
+{
+ "schema": "hardscene-observation/1",
+ "spec": {
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\025-scene_tex-retained-LegacyGL",
+  "build": "retained",
+  "family": "retained",
+  "case": "scene_tex",
+  "features": "scene_tex",
+  "pipeline": "LegacyGL",
+  "case_name": "scene_tex"
+ },
+ "freecad_version": [
+  "26",
+  "3",
+  "0",
+  "Unknown",
+  "Unknown",
+  "Unknown"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "features": {
+  "scene_tex": {
+   "built": true
+  }
+ },
+ "steps": [
+  "start",
+  "document and camera",
+  "scene added",
+  "initial frames",
+  "interaction",
+  "captured",
+  "done"
+ ],
+ "coin_dll": "F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\bin\\Coin4.dll",
+ "coin_sha256": "ea7b8f5d9c33fcbd71b50da9681ba35016ed405c39c5b8cf280f07a4294ee605",
+ "pipeline": {
+  "requested": "LegacyGL",
+  "available": true,
+  "active": "LegacyGL"
+ },
+ "types": {
+  "ShadowGroup": true,
+  "ShadowDirectionalLight": true,
+  "SceneTexture2": true,
+  "Annotation": true
+ },
+ "frames_initial_ms": [
+  16.792600043118,
+  16.830499982461333,
+  16.453499905765057,
+  0.02989999484270811,
+  0.010100076906383038
+ ],
+ "frames_after_ms": [
+  16.014200053177774,
+  0.03160000778734684,
+  0.009499955922365189,
+  0.006100046448409557,
+  0.005599926225841045,
+  0.005800044164061546,
+  0.006400048732757568,
+  0.005999929271638393,
+  0.005500041879713535,
+  0.004500034265220165
+ ],
+ "viewport": {
+  "logical": [
+   1100,
+   604
+  ],
+  "dpr": 1.0
+ },
+ "image_saved": true,
+ "saveImage_ok": true,
+ "complete": true
+}

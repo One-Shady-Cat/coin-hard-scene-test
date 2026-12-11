@@ -1,0 +1,20 @@
+{
+ "label": "t4-limit055b",
+ "builds": {
+  "retained": {
+   "python": "F:/Introspections/research/coin3d_upstream_alignment_2026-11-06/combined/runtime/bin/python.exe",
+   "family": "retained",
+   "pipelines": [
+    "LegacyGL",
+    "DrawList"
+   ]
+  }
+ },
+ "cases": {
+  "textured": "textured"
+ },
+ "env": {
+  "COIN_TEX2_LINEAR_LIMIT": "0.55"
+ },
+ "probe": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\probe.py"
+}

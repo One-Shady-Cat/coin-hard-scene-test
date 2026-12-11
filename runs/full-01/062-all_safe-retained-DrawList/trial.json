@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-01\\062-all_safe-retained-DrawList",
+ "build": "retained",
+ "family": "retained",
+ "case": "shadow,scene_tex,annotation,textured",
+ "features": "shadow,scene_tex,annotation,textured",
+ "pipeline": "DrawList",
+ "case_name": "all_safe"
+}

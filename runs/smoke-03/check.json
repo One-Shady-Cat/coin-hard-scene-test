@@ -1,0 +1,62 @@
+{
+ "schema": "hardscene-check/1",
+ "run": "smoke-03",
+ "trials": [
+  {
+   "trial": "000-all_safe-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2418,
+    "cyan": 0,
+    "magenta": 585,
+    "red": 6458,
+    "blue": 6446
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.006499933078885078
+  },
+  {
+   "trial": "001-all_hazard-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2367,
+    "cyan": 648,
+    "magenta": 585,
+    "red": 6458,
+    "blue": 6446
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.00500003807246685
+  }
+ ],
+ "regressions": [],
+ "passed": true
+}

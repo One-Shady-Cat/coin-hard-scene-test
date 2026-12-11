@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\048-textured-sb-B-master",
+ "build": "sb-B-master",
+ "family": "sandbox",
+ "case": "textured",
+ "features": "textured",
+ "pipeline": null,
+ "case_name": "textured"
+}

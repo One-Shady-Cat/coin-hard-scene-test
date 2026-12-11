@@ -1,0 +1,12 @@
+{
+ "env": {
+  "COIN_TEX2_LINEAR_LIMIT": "0.55"
+ },
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\t4-limit055b\\001-textured-retained-DrawList",
+ "build": "retained",
+ "family": "retained",
+ "case": "textured",
+ "features": "textured",
+ "pipeline": "DrawList",
+ "case_name": "textured"
+}

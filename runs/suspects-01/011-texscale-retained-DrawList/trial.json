@@ -1,0 +1,10 @@
+{
+ "env": {},
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\suspects-01\\011-texscale-retained-DrawList",
+ "build": "retained",
+ "family": "retained",
+ "case": "texscale",
+ "features": "texscale",
+ "pipeline": "DrawList",
+ "case_name": "texscale"
+}

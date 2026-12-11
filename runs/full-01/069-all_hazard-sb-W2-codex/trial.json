@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-01\\069-all_hazard-sb-W2-codex",
+ "build": "sb-W2-codex",
+ "family": "sandbox-weekly",
+ "case": "shadow,hazard,annotation,textured",
+ "features": "shadow,hazard,annotation,textured",
+ "pipeline": null,
+ "case_name": "all_hazard"
+}

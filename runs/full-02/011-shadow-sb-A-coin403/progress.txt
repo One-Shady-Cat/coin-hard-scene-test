@@ -1,0 +1,7 @@
+start
+document and camera
+scene added
+initial frames
+interaction
+captured
+done

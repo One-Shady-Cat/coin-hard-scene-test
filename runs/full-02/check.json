@@ -1,0 +1,2183 @@
+{
+ "schema": "hardscene-check/1",
+ "run": "full-02",
+ "trials": [
+  {
+   "trial": "000-base-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.005100038833916187
+  },
+  {
+   "trial": "001-base-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.00870006624609232
+  },
+  {
+   "trial": "002-base-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.723499982617795
+  },
+  {
+   "trial": "003-base-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.758799902163446,
+   "reference": "002-base-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "004-base-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.707599977962673,
+   "reference": "002-base-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "005-base-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.62210002541542,
+   "reference": "002-base-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "006-base-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "base",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.006600050255656242
+  },
+  {
+   "trial": "007-base-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "base",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.005400041118264198
+  },
+  {
+   "trial": "008-base-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "base",
+   "pipeline": "DrawList",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.018200022168457508,
+   "reference": "007-base-retained-LegacyGL",
+   "diff_from_reference": 0.0024277543648404576
+  },
+  {
+   "trial": "009-shadow-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 360103,
+    "yellow_dark": 12960,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.027300091460347176
+  },
+  {
+   "trial": "010-shadow-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 360103,
+    "yellow_dark": 12960,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.004500034265220165
+  },
+  {
+   "trial": "011-shadow-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 366834,
+    "yellow_dark": 13284,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.726600006222725
+  },
+  {
+   "trial": "012-shadow-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 366832,
+    "yellow_dark": 13366,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.779000055976212,
+   "reference": "011-shadow-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "013-shadow-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 366832,
+    "yellow_dark": 13366,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.894200001843274,
+   "reference": "011-shadow-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "014-shadow-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 366832,
+    "yellow_dark": 13366,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.75700000487268,
+   "reference": "011-shadow-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "015-shadow-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "shadow",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 360103,
+    "yellow_dark": 12960,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.00509992241859436
+  },
+  {
+   "trial": "016-shadow-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "shadow",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 360103,
+    "yellow_dark": 12960,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.004800036549568176
+  },
+  {
+   "trial": "017-shadow-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "shadow",
+   "pipeline": "DrawList",
+   "problems": [
+    "shadow: no shadow on the ground (dark fraction 0.0000)"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 373370,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.008499948307871819,
+   "reference": "016-shadow-retained-LegacyGL"
+  },
+  {
+   "trial": "018-scene_tex-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.005900044925510883
+  },
+  {
+   "trial": "019-scene_tex-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.004300032742321491
+  },
+  {
+   "trial": "020-scene_tex-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.69600000604987
+  },
+  {
+   "trial": "021-scene_tex-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.673599951900542,
+   "reference": "020-scene_tex-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "022-scene_tex-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.6840999154374,
+   "reference": "020-scene_tex-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "023-scene_tex-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.88889996148646,
+   "reference": "020-scene_tex-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "024-scene_tex-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "scene_tex",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.009900075383484364
+  },
+  {
+   "trial": "025-scene_tex-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "scene_tex",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.006100046448409557
+  },
+  {
+   "trial": "026-scene_tex-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "scene_tex",
+   "pipeline": "DrawList",
+   "problems": [
+    "scene texture: 0 green pixels"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.0065999338403344154,
+   "reference": "025-scene_tex-retained-LegacyGL"
+  },
+  {
+   "trial": "027-hazard-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.006600050255656242
+  },
+  {
+   "trial": "028-hazard-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.004500034265220165
+  },
+  {
+   "trial": "029-hazard-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.571299987845123
+  },
+  {
+   "trial": "030-hazard-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.636000014841557,
+   "reference": "029-hazard-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "031-hazard-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.5673999581486,
+   "reference": "029-hazard-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "032-hazard-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.625899937935174,
+   "reference": "029-hazard-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "033-hazard-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.004600035026669502
+  },
+  {
+   "trial": "034-hazard-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "hazard",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.005199923180043697
+  },
+  {
+   "trial": "035-hazard-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "hazard",
+   "pipeline": "DrawList",
+   "problems": [
+    "scene texture: 0 green pixels",
+    "hazard: annotation inside the texture pass not drawn (0 cyan pixels)"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.004800036549568176,
+   "reference": "034-hazard-retained-LegacyGL"
+  },
+  {
+   "trial": "036-annotation-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.005200039595365524
+  },
+  {
+   "trial": "037-annotation-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.004500034265220165
+  },
+  {
+   "trial": "038-annotation-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.733700060285628
+  },
+  {
+   "trial": "039-annotation-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.765600070357323,
+   "reference": "038-annotation-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "040-annotation-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.79679995868355,
+   "reference": "038-annotation-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "041-annotation-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.699899919331074,
+   "reference": "038-annotation-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "042-annotation-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "annotation",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.014899997040629387
+  },
+  {
+   "trial": "043-annotation-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "annotation",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.00500003807246685
+  },
+  {
+   "trial": "044-annotation-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "annotation",
+   "pipeline": "DrawList",
+   "problems": [
+    "annotation: not drawn on top (0 orange pixels)"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 0,
+    "blue": 0
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.00700005330145359,
+   "reference": "043-annotation-retained-LegacyGL"
+  },
+  {
+   "trial": "045-textured-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 16.08000008855015
+  },
+  {
+   "trial": "046-textured-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.0066999346017837524
+  },
+  {
+   "trial": "047-textured-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.661200090311468
+  },
+  {
+   "trial": "048-textured-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.54980005696416,
+   "reference": "047-textured-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "049-textured-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.60259999334812,
+   "reference": "047-textured-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "050-textured-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.626000055111945,
+   "reference": "047-textured-sb-A-coin403",
+   "diff_from_reference": 0.0
+  },
+  {
+   "trial": "051-textured-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "textured",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.00500003807246685
+  },
+  {
+   "trial": "052-textured-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "textured",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.004900037311017513
+  },
+  {
+   "trial": "053-textured-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "textured",
+   "pipeline": "DrawList",
+   "problems": [
+    "texture: checker blurred (8093 blended purple pixels; textureQuality 0.1 asks for sharp squares)"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 8093,
+    "red": 700,
+    "blue": 702
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.005200039595365524,
+   "reference": "052-textured-retained-LegacyGL"
+  },
+  {
+   "trial": "054-all_safe-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 0.005500041879713535
+  },
+  {
+   "trial": "055-all_safe-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.005999929271638393
+  },
+  {
+   "trial": "056-all_safe-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343749,
+    "yellow_dark": 13284,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.47699996829033
+  },
+  {
+   "trial": "057-all_safe-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343747,
+    "yellow_dark": 13366,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.651100013405085,
+   "reference": "056-all_safe-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "058-all_safe-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343747,
+    "yellow_dark": 13366,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.700099920853972,
+   "reference": "056-all_safe-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "059-all_safe-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343747,
+    "yellow_dark": 13366,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.879200004041195,
+   "reference": "056-all_safe-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "060-all_safe-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "all_safe",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.004499917849898338
+  },
+  {
+   "trial": "061-all_safe-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "all_safe",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2400,
+    "cyan": 0,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.011299969628453255
+  },
+  {
+   "trial": "062-all_safe-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "all_safe",
+   "pipeline": "DrawList",
+   "problems": [
+    "shadow: no shadow on the ground (dark fraction 0.0000)",
+    "scene texture: 0 green pixels",
+    "annotation: not drawn on top (0 orange pixels)",
+    "texture: checker blurred (8093 blended purple pixels; textureQuality 0.1 asks for sharp squares)"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 350890,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 8093,
+    "red": 700,
+    "blue": 702
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.00509992241859436,
+   "reference": "061-all_safe-retained-LegacyGL"
+  },
+  {
+   "trial": "063-all_hazard-main-stock",
+   "build": "main-stock",
+   "family": "main",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "36a69c14cf34",
+   "frame_ms_median": 16.161900013685226
+  },
+  {
+   "trial": "064-all_hazard-fc263-installed",
+   "build": "fc263-installed",
+   "family": "fc263",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "13e222c20ae7",
+   "frame_ms_median": 0.004599918611347675
+  },
+  {
+   "trial": "065-all_hazard-sb-A-coin403",
+   "build": "sb-A-coin403",
+   "family": "sandbox",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343749,
+    "yellow_dark": 13284,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.3",
+   "coin_sha256": "9e841bf7e2b7",
+   "frame_ms_median": 16.89800003077835
+  },
+  {
+   "trial": "066-all_hazard-sb-B-master",
+   "build": "sb-B-master",
+   "family": "sandbox",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343747,
+    "yellow_dark": 13366,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "7167f3eba4fa",
+   "frame_ms_median": 16.640400048345327,
+   "reference": "065-all_hazard-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "067-all_hazard-sb-C-pr833",
+   "build": "sb-C-pr833",
+   "family": "sandbox",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343747,
+    "yellow_dark": 13366,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "2c3af1985fc5",
+   "frame_ms_median": 16.8088999344036,
+   "reference": "065-all_hazard-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "068-all_hazard-sb-F-v3",
+   "build": "sb-F-v3",
+   "family": "sandbox",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    610
+   ],
+   "counts": {
+    "yellow_lit": 343747,
+    "yellow_dark": 13366,
+    "green": 2358,
+    "cyan": 660,
+    "orange": 820,
+    "purple": 0,
+    "red": 6602,
+    "blue": 6601
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b4ea5598f73e",
+   "frame_ms_median": 16.59989997278899,
+   "reference": "065-all_hazard-sb-A-coin403",
+   "diff_from_reference": 0.00012220566318926974
+  },
+  {
+   "trial": "069-all_hazard-sb-W2-codex",
+   "build": "sb-W2-codex",
+   "family": "sandbox-weekly",
+   "case": "all_hazard",
+   "pipeline": null,
+   "problems": [],
+   "process": "EXIT_NONZERO",
+   "exit_code": 3221225477,
+   "exit_crash": true,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "b5c37227d263",
+   "frame_ms_median": 0.004800036549568176
+  },
+  {
+   "trial": "070-all_hazard-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "all_hazard",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 337623,
+    "yellow_dark": 12960,
+    "green": 2349,
+    "cyan": 648,
+    "orange": 807,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.006400048732757568
+  },
+  {
+   "trial": "071-all_hazard-retained-DrawList",
+   "build": "retained",
+   "family": "retained",
+   "case": "all_hazard",
+   "pipeline": "DrawList",
+   "problems": [
+    "shadow: no shadow on the ground (dark fraction 0.0000)",
+    "scene texture: 0 green pixels",
+    "hazard: annotation inside the texture pass not drawn (0 cyan pixels)",
+    "annotation: not drawn on top (0 orange pixels)",
+    "texture: checker blurred (8093 blended purple pixels; textureQuality 0.1 asks for sharp squares)"
+   ],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 350890,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 8093,
+    "red": 700,
+    "blue": 702
+   },
+   "verdict": "FAIL",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.004900037311017513,
+   "reference": "070-all_hazard-retained-LegacyGL"
+  }
+ ],
+ "regressions": [
+  "017-shadow-retained-DrawList: FAIL where 016-shadow-retained-LegacyGL is PASS",
+  "026-scene_tex-retained-DrawList: FAIL where 025-scene_tex-retained-LegacyGL is PASS",
+  "035-hazard-retained-DrawList: FAIL where 034-hazard-retained-LegacyGL is PASS",
+  "044-annotation-retained-DrawList: FAIL where 043-annotation-retained-LegacyGL is PASS",
+  "053-textured-retained-DrawList: FAIL where 052-textured-retained-LegacyGL is PASS",
+  "062-all_safe-retained-DrawList: FAIL where 061-all_safe-retained-LegacyGL is PASS",
+  "071-all_hazard-retained-DrawList: FAIL where 070-all_hazard-retained-LegacyGL is PASS"
+ ],
+ "passed": false
+}

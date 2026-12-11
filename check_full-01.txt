@@ -1,0 +1,74 @@
+PASS        000-base-main-stock                          SIM Coin 4.0.10  
+CRASH       001-base-fc263-installed                                        process EXIT_NONZERO exit 3221225477; observations incomplete at done
+FAIL        002-base-sb-A-coin403                        SIM Coin 4.0.3     scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        003-base-sb-B-master                         SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        004-base-sb-C-pr833                          SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        005-base-sb-F-v3                             SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+CRASH       006-base-sb-W2-codex                                            process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        007-base-retained-LegacyGL                   SIM Coin 4.0.10  
+PASS        008-base-retained-DrawList                   SIM Coin 4.0.10  diff 0.0117 vs 007-base-retained-LegacyGL
+PASS        009-shadow-main-stock                        SIM Coin 4.0.10  
+CRASH       010-shadow-fc263-installed                                      process EXIT_NONZERO exit 3221225477; observations incomplete at done
+FAIL        011-shadow-sb-A-coin403                      SIM Coin 4.0.3     scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        012-shadow-sb-B-master                       SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        013-shadow-sb-C-pr833                        SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        014-shadow-sb-F-v3                           SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+CRASH       015-shadow-sb-W2-codex                                          process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        016-shadow-retained-LegacyGL                 SIM Coin 4.0.10  
+FAIL        017-shadow-retained-DrawList                 SIM Coin 4.0.10    shadow: no shadow on the ground (dark fraction 0.0000)
+PASS        018-scene_tex-main-stock                     SIM Coin 4.0.10  
+CRASH       019-scene_tex-fc263-installed                                   process EXIT_NONZERO exit 3221225477; observations incomplete at done
+FAIL        020-scene_tex-sb-A-coin403                   SIM Coin 4.0.3     texture absent but red 32 / blue 25 pixels
+FAIL        021-scene_tex-sb-B-master                    SIM Coin 4.0.10    texture absent but red 32 / blue 25 pixels
+FAIL        022-scene_tex-sb-C-pr833                     SIM Coin 4.0.10    texture absent but red 32 / blue 25 pixels
+FAIL        023-scene_tex-sb-F-v3                        SIM Coin 4.0.10    texture absent but red 32 / blue 25 pixels
+CRASH       024-scene_tex-sb-W2-codex                                       process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        025-scene_tex-retained-LegacyGL              SIM Coin 4.0.10  
+FAIL        026-scene_tex-retained-DrawList              SIM Coin 4.0.10    scene texture: 18 green pixels
+PASS        027-hazard-main-stock                        SIM Coin 4.0.10  
+CRASH       028-hazard-fc263-installed                                      process EXIT_NONZERO exit 3221225477; observations incomplete at done
+FAIL        029-hazard-sb-A-coin403                      SIM Coin 4.0.3     texture absent but red 32 / blue 25 pixels
+FAIL        030-hazard-sb-B-master                       SIM Coin 4.0.10    texture absent but red 32 / blue 25 pixels
+FAIL        031-hazard-sb-C-pr833                        SIM Coin 4.0.10    texture absent but red 32 / blue 25 pixels
+FAIL        032-hazard-sb-F-v3                           SIM Coin 4.0.10    texture absent but red 32 / blue 25 pixels
+CRASH       033-hazard-sb-W2-codex                                          process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        034-hazard-retained-LegacyGL                 SIM Coin 4.0.10  
+FAIL        035-hazard-retained-DrawList                 SIM Coin 4.0.10    scene texture: 18 green pixels | hazard: annotation inside the texture pass not drawn (0 cyan pixels)
+PASS        036-annotation-main-stock                    SIM Coin 4.0.10  
+CRASH       037-annotation-fc263-installed                                  process EXIT_NONZERO exit 3221225477; observations incomplete at done
+FAIL        038-annotation-sb-A-coin403                  SIM Coin 4.0.3     scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        039-annotation-sb-B-master                   SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        040-annotation-sb-C-pr833                    SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+FAIL        041-annotation-sb-F-v3                       SIM Coin 4.0.10    scene texture absent but 32 green pixels | texture absent but red 32 / blue 25 pixels
+CRASH       042-annotation-sb-W2-codex                                      process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        043-annotation-retained-LegacyGL             SIM Coin 4.0.10  
+FAIL        044-annotation-retained-DrawList             SIM Coin 4.0.10    annotation: not drawn on top (0 magenta pixels)
+PASS        045-textured-main-stock                      SIM Coin 4.0.10  
+CRASH       046-textured-fc263-installed                                    process EXIT_NONZERO exit 3221225477; observations incomplete at done
+FAIL        047-textured-sb-A-coin403                    SIM Coin 4.0.3     scene texture absent but 32 green pixels
+FAIL        048-textured-sb-B-master                     SIM Coin 4.0.10    scene texture absent but 32 green pixels
+FAIL        049-textured-sb-C-pr833                      SIM Coin 4.0.10    scene texture absent but 32 green pixels
+FAIL        050-textured-sb-F-v3                         SIM Coin 4.0.10    scene texture absent but 32 green pixels
+CRASH       051-textured-sb-W2-codex                                        process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        052-textured-retained-LegacyGL               SIM Coin 4.0.10  
+FAIL        053-textured-retained-DrawList               SIM Coin 4.0.10    annotation absent but 8093 magenta pixels
+PASS        054-all_safe-main-stock                      SIM Coin 4.0.10  
+CRASH       055-all_safe-fc263-installed                                    process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        056-all_safe-sb-A-coin403                    SIM Coin 4.0.3   
+PASS        057-all_safe-sb-B-master                     SIM Coin 4.0.10  diff 0.0001 vs 056-all_safe-sb-A-coin403
+PASS        058-all_safe-sb-C-pr833                      SIM Coin 4.0.10  diff 0.0001 vs 056-all_safe-sb-A-coin403
+PASS        059-all_safe-sb-F-v3                         SIM Coin 4.0.10  diff 0.0001 vs 056-all_safe-sb-A-coin403
+CRASH       060-all_safe-sb-W2-codex                                        process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        061-all_safe-retained-LegacyGL               SIM Coin 4.0.10  
+FAIL        062-all_safe-retained-DrawList               SIM Coin 4.0.10    shadow: no shadow on the ground (dark fraction 0.0000) | scene texture: 18 green pixels
+PASS        063-all_hazard-main-stock                    SIM Coin 4.0.10  
+CRASH       064-all_hazard-fc263-installed                                  process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        065-all_hazard-sb-A-coin403                  SIM Coin 4.0.3   
+PASS        066-all_hazard-sb-B-master                   SIM Coin 4.0.10  diff 0.0001 vs 065-all_hazard-sb-A-coin403
+PASS        067-all_hazard-sb-C-pr833                    SIM Coin 4.0.10  diff 0.0001 vs 065-all_hazard-sb-A-coin403
+PASS        068-all_hazard-sb-F-v3                       SIM Coin 4.0.10  diff 0.0001 vs 065-all_hazard-sb-A-coin403
+CRASH       069-all_hazard-sb-W2-codex                                      process EXIT_NONZERO exit 3221225477; observations incomplete at done
+PASS        070-all_hazard-retained-LegacyGL             SIM Coin 4.0.10  
+FAIL        071-all_hazard-retained-DrawList             SIM Coin 4.0.10    shadow: no shadow on the ground (dark fraction 0.0000) | scene texture: 18 green pixels | hazard: annotation inside the texture pass not drawn (0 cyan pixels)
+REGRESSIONS: ['017-shadow-retained-DrawList: FAIL where 016-shadow-retained-LegacyGL is PASS', '026-scene_tex-retained-DrawList: FAIL where 025-scene_tex-retained-LegacyGL is PASS', '035-hazard-retained-DrawList: FAIL where 034-hazard-retained-LegacyGL is PASS', '044-annotation-retained-DrawList: FAIL where 043-annotation-retained-LegacyGL is PASS', '053-textured-retained-DrawList: FAIL where 052-textured-retained-LegacyGL is PASS', '062-all_safe-retained-DrawList: FAIL where 061-all_safe-retained-LegacyGL is PASS', '071-all_hazard-retained-DrawList: FAIL where 070-all_hazard-retained-LegacyGL is PASS']
+OVERALL FAIL

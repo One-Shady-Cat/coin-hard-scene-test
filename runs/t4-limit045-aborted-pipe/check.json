@@ -1,0 +1,37 @@
+{
+ "schema": "hardscene-check/1",
+ "run": "t4-limit045",
+ "trials": [
+  {
+   "trial": "000-textured-retained-LegacyGL",
+   "build": "retained",
+   "family": "retained",
+   "case": "textured",
+   "pipeline": "LegacyGL",
+   "problems": [],
+   "process": "SUCCESS",
+   "exit_code": 0,
+   "exit_crash": false,
+   "size": [
+    1100,
+    604
+   ],
+   "counts": {
+    "yellow_lit": 0,
+    "yellow_dark": 0,
+    "green": 0,
+    "cyan": 0,
+    "orange": 0,
+    "purple": 0,
+    "red": 6440,
+    "blue": 6440
+   },
+   "verdict": "PASS",
+   "coin": "SIM Coin 4.0.10",
+   "coin_sha256": "ea7b8f5d9c33",
+   "frame_ms_median": 0.004799920134246349
+  }
+ ],
+ "regressions": [],
+ "passed": true
+}

@@ -1,0 +1,9 @@
+#Inventor V2.1 ascii
+# Hard-scene case "annotation_on_top" (stock Coin nodes). Expected: see FIX_TARGETS.md.
+Separator {
+OrthographicCamera { position 0 0 500 orientation 0 0 1 0 nearDistance 1 farDistance 2000 focalDistance 500 height 150 }
+DirectionalLight { direction 0 0 -1 }
+Separator { Material { diffuseColor 0.65 0.65 0.7 } Translation { translation 40 20 10 } Cube { width 20 height 20 depth 20 } }
+
+Annotation { LightModel { model BASE_COLOR } BaseColor { rgb 1 0.5 0 } Translation { translation 40 20 10 } Sphere { radius 4 } }
+}

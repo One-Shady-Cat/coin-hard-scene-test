@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\031-hazard-sb-C-pr833",
+ "build": "sb-C-pr833",
+ "family": "sandbox",
+ "case": "hazard",
+ "features": "hazard",
+ "pipeline": null,
+ "case_name": "hazard"
+}

@@ -1,0 +1,9 @@
+{
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\full-02\\070-all_hazard-retained-LegacyGL",
+ "build": "retained",
+ "family": "retained",
+ "case": "shadow,hazard,annotation,textured",
+ "features": "shadow,hazard,annotation,textured",
+ "pipeline": "LegacyGL",
+ "case_name": "all_hazard"
+}
