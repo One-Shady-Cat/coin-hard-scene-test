@@ -63,7 +63,7 @@ DrawList's default for a node it does not understand is to **draw it as a plain 
 A rule worth proposing: **every node with its own `GLRender` but no `IRRender` is unsupported by default.** An allowlist would then grow as each node is given real retained support. With that rule, T1–T3 become correct pictures at once, through fallback, and any future custom node fails safe instead of drawing wrong.
 
 ## Test material ready to offer
-- **`scenes/*.iv`:** five standalone Inventor files using only stock Coin nodes, with a fixed orthographic camera, each targeting one gap. They suit #59's `CoinVisualTests`, which renders `.iv` scenes and compares PNGs.
+- **`scenes/*.iv`:** standalone Inventor files (only `annotation_on_top`, `environment_ambient` and `scene_texture` are reliable outside FreeCAD; see README) using only stock Coin nodes, with a fixed orthographic camera, each targeting one gap. They suit #59's `CoinVisualTests`, which renders `.iv` scenes and compares PNGs.
   - Each file loads with Coin 4.0.10.
   - **Not done:** rendering them standalone. The verified pictures come from the FreeCAD runs, where a real `Part::Box` occludes the annotation. The `.iv` uses a plain grey cube instead.
 - **`probe.py` / `check.py`:** the FreeCAD-hosted test and its pixel checker (17 tests, 12 mutation checks).
@@ -80,3 +80,10 @@ A rule worth proposing: **every node with its own `GLRender` but no `IRRender` i
 
 ## Status at the newest stack head (2026-12-10, read-only GitHub check)
 FreeCAD/coin #80 head `17a9e4b21b64`: the five nodes still have no `IRRender`, only `SoShaderProgram` calls `markUnsupported`, and the IR action has no annotation handling. **Source check only; not re-run.**
+
+## Confirmed by running the #80 head (2026-12-10)
+A standalone C++ renderer linked against a Coin built from `17a9e4b21b64` (README, last section, and `runs/iv-head-native`) shows:
+- **Findings 2, 3 and 5 reproduce:** the old renderer is correct and DrawList is wrong.
+- **No scene triggered the fallback:** every DrawList render reported `used = DrawList`, fallback `NONE`.
+
+Findings 1 and 4 at the head rest on the source check plus the earlier FreeCAD-hosted runs, because their standalone scenes are not reliable.

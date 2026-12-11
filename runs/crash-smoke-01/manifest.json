@@ -1,0 +1,15 @@
+{
+ "label": "crash-smoke-01",
+ "builds": {
+  "sb-A-coin403": {
+   "python": "D:/FreeCAD-coin-sandbox/A-stock-4.0.3/bin/python.exe",
+   "family": "sandbox"
+  }
+ },
+ "cases": {
+  "pass": "pass",
+  "nopass": "nopass"
+ },
+ "env": {},
+ "probe": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\crash_probe.py"
+}

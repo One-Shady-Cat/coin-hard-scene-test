@@ -1,0 +1,49 @@
+{
+ "coin_version": "SIM Coin 4.0.10",
+ "context_created": true,
+ "results": [
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": "\\research\\coin3d_hard_scene_2026-12-10\\ivrender.py\", line 53, in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\fc-linkicon\\build\\Mod\\pivy\\coin.py\", line 47261, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": "\\research\\coin3d_hard_scene_2026-12-10\\ivrender.py\", line 53, in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\fc-linkicon\\build\\Mod\\pivy\\coin.py\", line 47261, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": "\\research\\coin3d_hard_scene_2026-12-10\\ivrender.py\", line 53, in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\fc-linkicon\\build\\Mod\\pivy\\coin.py\", line 47261, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": "\\research\\coin3d_hard_scene_2026-12-10\\ivrender.py\", line 53, in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\fc-linkicon\\build\\Mod\\pivy\\coin.py\", line 47261, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": "\\research\\coin3d_hard_scene_2026-12-10\\ivrender.py\", line 53, in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\fc-linkicon\\build\\Mod\\pivy\\coin.py\", line 47261, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": "\\research\\coin3d_hard_scene_2026-12-10\\ivrender.py\", line 53, in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\fc-linkicon\\build\\Mod\\pivy\\coin.py\", line 47261, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  }
+ ],
+ "gl": {
+  "version": [
+   4,
+   6
+  ],
+  "profile": "OpenGLContextProfile.CompatibilityProfile"
+ }
+}

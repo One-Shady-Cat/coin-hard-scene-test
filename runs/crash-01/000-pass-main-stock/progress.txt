@@ -1,0 +1,10 @@
+start
+document
+pass built
+initial frames
+select group
+preselect face
+select face
+transparency
+placement drag
+done

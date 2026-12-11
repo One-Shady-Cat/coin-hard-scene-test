@@ -7,9 +7,11 @@ ShowRoom code here (so no licence question). It came from the ShowRoom compariso
 
 Status: research; Windows only. Not affiliated with or reviewed by the Coin or FreeCAD projects.
 
+**Correction (2026-12-10, second commit):** rendered outside FreeCAD, only three of the six `scenes/*.iv` files work as standalone tests: `annotation_on_top.iv`, `environment_ambient.iv`, `scene_texture.iv`. The other three (`shadow`, `annotation_in_texture_pass`, `texture_quality_nearest`) do not behave as intended standalone; the FreeCAD-hosted runs are the evidence for those findings. See "Standalone scene renders" and "Run on the newest DrawList code" below.
+
 **AI disclosure:** built, run and written with Claude Opus 5.5 (Claude Code) under a process owned by the repository owner. Licence: MIT (`LICENSE`). The scenes use only stock Coin nodes; no Coin or ShowRoom code is included.
 
-**Paths:** the documents mention folders on the test computer (`F:\...`, `D:\...`). In this repository the same files sit at the top level; `config.json` lists the FreeCAD runtimes of that computer and must be edited to run elsewhere.
+**Paths:** the documents mention folders on the test computer (`F:\...`, `D:\...`). In this repository the same files sit at the top level; `config.json` lists the FreeCAD runtimes of that computer and must be edited to run elsewhere. `native/ivrender_native.cpp` is the standalone C++ renderer (its original folder is `../coin3d_drawlist_head_2026-12-10`).
 
 ## What it draws (top view, fixed camera)
 | Feature | Stock Coin nodes | Colour the checker looks for |
@@ -91,3 +93,43 @@ This test reproduces the setup, not the crash. Turning it into a crash reproduce
 - **`SoTextureScalePolicy`:** no difference from LegacyGL (the original oracle was wrong and was narrowed; see FIX_TARGETS.md).
 
 Checker: 22 tests; 7 more mutation checks caught.
+
+## Standalone scene renders (`ivrender.py`, `ivcheck.py`, `runs/iv-*`, 2026-12-10)
+Each `scenes/*.iv` file was rendered **outside FreeCAD's viewer**: Coin's `SoRenderManager` drawing into an offscreen OpenGL 4.6 compatibility context, once per pipeline.
+
+| Scene | Main Coin (LegacyGL) | Retained LegacyGL | Retained DrawList | Usable as a standalone test? |
+|---|---|---|---|---|
+| `annotation_on_top.iv` | PASS | PASS | FAIL (not on top) | **Yes** |
+| `environment_ambient.iv` | PASS | PASS | FAIL (no ambient) | **Yes** |
+| `scene_texture.iv` | PASS | PASS | FAIL (white quad) | **Yes** |
+| `shadow.iv` | FAIL (black ground) | FAIL (shadow too faint for the checker) | FAIL (nothing drawn) | **No**: behaves differently standalone |
+| `annotation_in_texture_pass.iv` | FAIL (no cyan marker) | FAIL | FAIL | **No** |
+| `texture_quality_nearest.iv` | PASS | PASS | FAIL (nothing drawn at all, unlike inside FreeCAD, where it was blurred) | **No** for DrawList |
+
+The FreeCAD-hosted runs (`runs/full-02`, `runs/t4-*`, `runs/suspects-01`) remain the evidence for findings 1 and 4. The first attempt (`runs/iv-*-failed-bgcolor`) failed on a wrong colour type in my script; it is kept.
+
+## ShowRoom crash reproduction attempt (`crash_probe.py`, `runs/crash-01`, 2026-12-10)
+- **Setup:** an `SoSceneTexture2` whose scene **shares FreeCAD's own object nodes** (`ViewObject.RootNode`), mapped onto a cube in the main view, with no `SoAnnotation` guard. This is the situation ShowRoom's pitfalls describe.
+- **Sequence:** redraws → select a group → preselect a face → select a face → transparency changes → sketch edit (`setEdit` / `resetEdit`) → 20-step placement drag.
+- **Control:** the same sequence without the pass.
+- **Result:** **no crash in any build** (main, 26.3, sandboxes A/B/C/F/W2, retained LegacyGL and DrawList). Every trial reached `done`. 26.3 and W2 died only at exit, as always.
+- **Proof the pass really rendered FreeCAD's nodes:** `runs/crash-01/*-pass-*/initial.png` shows the box and the transparent cylinder on the textured cube.
+- **Not tried:**
+  - FreeCAD's "selection on top" preference;
+  - assembly part dragging (needs the Assembly workbench);
+  - ShowRoom's own multi-pass ambient occlusion;
+  - an annotation inside the pass together with FreeCAD's delayed nodes.
+
+## Run on the newest DrawList code (FreeCAD/coin #80 head `17a9e4b21b64`, 2026-12-10)
+- **Coin built** from `stack/retained-instance-data` with the same options as the research build (`D:\coin3d_drawlist_head_2026-12-10\build`, no compile errors).
+- **The FreeCAD-hosted test could not run with it.** A copy of the retained runtime with this `Coin4.dll` fails to load: `FreeCADGui` and pivy's `_coin` both need a Coin function the newest branch lacks ("The specified procedure could not be found", `runs/head-smoke-01`). That FreeCAD was built against the older research Coin; running it would need FreeCAD and pivy rebuilt.
+- **Instead, a standalone C++ renderer** linked directly against that Coin (`../coin3d_drawlist_head_2026-12-10/ivrender_native.cpp`): hidden WGL context, offscreen framebuffer, `SoRenderManager` with an explicit pipeline; it also reports the manager's `RenderResult`. Results are in `runs/iv-head-native`.
+
+| Scene | LegacyGL | DrawList | DrawList `RenderResult` |
+|---|---|---|---|
+| `annotation_on_top.iv` | PASS | **FAIL** (not on top) | used DrawList, fallback NONE |
+| `environment_ambient.iv` | PASS | **FAIL** (no ambient) | used DrawList, fallback NONE |
+| `scene_texture.iv` | PASS | **FAIL** (blank) | used DrawList, fallback NONE |
+| `shadow.iv`, `annotation_in_texture_pass.iv`, `texture_quality_nearest.iv` | not reliable standalone (as before) | — | used DrawList, fallback NONE |
+
+**So findings 2, 3 and 5 are now confirmed by running the newest head, not only by reading it.** Every DrawList render reported `usedPipeline = DrawList` with fallback `NONE`, including the shadow and scene-texture scenes: no node triggered the LegacyGL fallback. That confirms the general point (fallback is not used for these nodes) at the head.

@@ -1,0 +1,105 @@
+{
+ "gl": {
+  "gl_version": "4.6.0 Compatibility Profile Context 26.11.2.261112",
+  "renderer": "AMD Radeon RX 6700 XT"
+ },
+ "coin": "FreeCAD/coin 17a9e4b21b64 (#80 head)",
+ "results": [
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "LegacyGL",
+   "result": "rendered",
+   "png": "annotation_in_texture_pass-LegacyGL.png",
+   "used": "LegacyGL",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "DrawList",
+   "result": "rendered",
+   "png": "annotation_in_texture_pass-DrawList.png",
+   "used": "DrawList",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "LegacyGL",
+   "result": "rendered",
+   "png": "annotation_on_top-LegacyGL.png",
+   "used": "LegacyGL",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "DrawList",
+   "result": "rendered",
+   "png": "annotation_on_top-DrawList.png",
+   "used": "DrawList",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "LegacyGL",
+   "result": "rendered",
+   "png": "environment_ambient-LegacyGL.png",
+   "used": "LegacyGL",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "DrawList",
+   "result": "rendered",
+   "png": "environment_ambient-DrawList.png",
+   "used": "DrawList",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "LegacyGL",
+   "result": "rendered",
+   "png": "scene_texture-LegacyGL.png",
+   "used": "LegacyGL",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "DrawList",
+   "result": "rendered",
+   "png": "scene_texture-DrawList.png",
+   "used": "DrawList",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "LegacyGL",
+   "result": "rendered",
+   "png": "shadow-LegacyGL.png",
+   "used": "LegacyGL",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "DrawList",
+   "result": "rendered",
+   "png": "shadow-DrawList.png",
+   "used": "DrawList",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "LegacyGL",
+   "result": "rendered",
+   "png": "texture_quality_nearest-LegacyGL.png",
+   "used": "LegacyGL",
+   "fallback": "NONE"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "DrawList",
+   "result": "rendered",
+   "png": "texture_quality_nearest-DrawList.png",
+   "used": "DrawList",
+   "fallback": "NONE"
+  }
+ ]
+}

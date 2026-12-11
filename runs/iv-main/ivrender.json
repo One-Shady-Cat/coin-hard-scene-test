@@ -1,0 +1,55 @@
+{
+ "coin_version": "SIM Coin 4.0.10",
+ "context_created": true,
+ "results": [
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "LegacyGL",
+   "png": "annotation_in_texture_pass-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "LegacyGL",
+   "png": "annotation_on_top-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "LegacyGL",
+   "png": "environment_ambient-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "LegacyGL",
+   "png": "scene_texture-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "LegacyGL",
+   "png": "shadow-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "LegacyGL",
+   "png": "texture_quality_nearest-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  }
+ ],
+ "gl": {
+  "version": [
+   4,
+   6
+  ],
+  "profile": "OpenGLContextProfile.CompatibilityProfile"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "hardscene-crash/1",
+ "spec": {
+  "env": {},
+  "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\crash-01\\009-nopass-main-stock",
+  "build": "main-stock",
+  "family": "main",
+  "case": "nopass",
+  "features": "nopass",
+  "pipeline": null,
+  "case_name": "nopass"
+ },
+ "freecad_version": [
+  "27",
+  "1",
+  "0",
+  "20261110 (Git shallow)",
+  "git://github.com/FreeCAD/FreeCAD.git",
+  "2026/11/10 10:22:59",
+  "HEAD",
+  "0f6000ab21da69e8cb6725d19b3b3849a0aa9b0d"
+ ],
+ "coin_version": "SIM Coin 4.0.10",
+ "steps": [
+  "start",
+  "document",
+  "no pass (control)",
+  "initial frames",
+  "select group",
+  "preselect face",
+  "select face",
+  "transparency",
+  "placement drag",
+  "done"
+ ],
+ "sketcher": "not available",
+ "complete": true
+}

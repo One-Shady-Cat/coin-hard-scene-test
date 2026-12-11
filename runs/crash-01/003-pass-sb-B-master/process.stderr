@@ -1,0 +1,2 @@
+F:\Introspections\research\coin3d_hard_scene_2026-12-10\crash_probe.py:95: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+  if vo is not None and getattr(vo, 'RootNode', None) is not None:

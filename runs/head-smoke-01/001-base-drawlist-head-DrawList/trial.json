@@ -1,0 +1,10 @@
+{
+ "env": {},
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\head-smoke-01\\001-base-drawlist-head-DrawList",
+ "build": "drawlist-head",
+ "family": "drawlist-head",
+ "case": "",
+ "features": "",
+ "pipeline": "DrawList",
+ "case_name": "base"
+}

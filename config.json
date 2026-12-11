@@ -36,6 +36,15 @@
     "LegacyGL",
     "DrawList"
    ]
+  },
+  "drawlist-head": {
+   "python": "D:/coin3d_drawlist_head_2026-12-10/runtime/bin/python.exe",
+   "family": "drawlist-head",
+   "pipelines": [
+    "LegacyGL",
+    "DrawList"
+   ],
+   "_note": "copy of the retained runtime with Coin4.dll from FreeCAD/coin stack/retained-instance-data 17a9e4b21b64 (PR #80 head); FreeCAD modules and pivy NOT rebuilt"
   }
  },
  "cases": {
@@ -50,6 +59,8 @@
   "environment": "environment",
   "alphatest": "alphatest",
   "alpha_pass": "alpha_pass",
-  "texscale": "texscale"
+  "texscale": "texscale",
+  "pass": "pass",
+  "nopass": "nopass"
  }
 }

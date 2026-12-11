@@ -38,6 +38,7 @@ def main() -> int:
     ap.add_argument('--builds', default='')
     ap.add_argument('--cases', default='')
     ap.add_argument('--timeout', type=int, default=240)
+    ap.add_argument('--probe', default='probe.py', help='probe script in this folder (probe.py or crash_probe.py)')
     ap.add_argument('--env', action='append', default=[], help='KEY=VALUE set in each trial after cleaning (recorded in the manifest)')
     a = ap.parse_args()
     if os.name != 'nt':
@@ -56,7 +57,7 @@ def main() -> int:
     root.mkdir(parents=True)
     extra_env = dict(kv.split('=', 1) for kv in a.env)
     (root / 'manifest.json').write_text(json.dumps({'label': a.label, 'builds': builds, 'cases': cases, 'env': extra_env,
-                                                    'probe': str(ROOT / 'probe.py')}, indent=1))
+                                                    'probe': str(ROOT / a.probe)}, indent=1))
     saved = dict(os.environ)
     n = 0
     for case, feats in cases.items():
@@ -76,7 +77,7 @@ def main() -> int:
                 py = Path(b['python'])
                 clean_env(prof, d / 'trial.json', py.parent)
                 os.environ.update(extra_env)
-                r = supervise([str(py), str(ROOT / 'probe.py')], d / 'process', a.timeout,
+                r = supervise([str(py), str(ROOT / a.probe)], d / 'process', a.timeout,
                               4 * 1024 ** 3, 8 * 1024 ** 2, show_window=True)
                 os.environ.clear(); os.environ.update(saved)
                 print(json.dumps({'trial': tag, 'outcome': r['outcome'], 'exit': r.get('exit_code'),

@@ -1,0 +1,85 @@
+{
+ "coin_version": "SIM Coin 4.0.10",
+ "context_created": true,
+ "results": [
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "DrawList",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "DrawList",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "DrawList",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "DrawList",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "DrawList",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "LegacyGL",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "DrawList",
+   "result": "ERROR",
+   "error": ", in <module>\n    rm.setBackgroundColor(coin.SbColor(0.35, 0.35, 0.55))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\Introspections\\research\\coin3d_upstream_alignment_2026-11-06\\combined\\runtime\\Mod\\pivy\\coin.py\", line 44066, in setBackgroundColor\n    return _coin.SoRenderManager_setBackgroundColor(self, color)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTypeError: in method 'SoRenderManager_setBackgroundColor', argument 2 of type 'SbColor4f const &'\n"
+  }
+ ],
+ "gl": {
+  "version": [
+   4,
+   6
+  ],
+  "profile": "OpenGLContextProfile.CompatibilityProfile"
+ }
+}

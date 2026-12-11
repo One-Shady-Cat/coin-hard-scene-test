@@ -1,0 +1,109 @@
+{
+ "coin_version": "SIM Coin 4.0.10",
+ "context_created": true,
+ "results": [
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "LegacyGL",
+   "active_pipeline": "0",
+   "png": "annotation_in_texture_pass-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "annotation_in_texture_pass",
+   "pipeline": "DrawList",
+   "active_pipeline": "1",
+   "png": "annotation_in_texture_pass-DrawList.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "LegacyGL",
+   "active_pipeline": "0",
+   "png": "annotation_on_top-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "annotation_on_top",
+   "pipeline": "DrawList",
+   "active_pipeline": "1",
+   "png": "annotation_on_top-DrawList.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "LegacyGL",
+   "active_pipeline": "0",
+   "png": "environment_ambient-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "environment_ambient",
+   "pipeline": "DrawList",
+   "active_pipeline": "1",
+   "png": "environment_ambient-DrawList.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "LegacyGL",
+   "active_pipeline": "0",
+   "png": "scene_texture-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "scene_texture",
+   "pipeline": "DrawList",
+   "active_pipeline": "1",
+   "png": "scene_texture-DrawList.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "LegacyGL",
+   "active_pipeline": "0",
+   "png": "shadow-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "shadow",
+   "pipeline": "DrawList",
+   "active_pipeline": "1",
+   "png": "shadow-DrawList.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "LegacyGL",
+   "active_pipeline": "0",
+   "png": "texture_quality_nearest-LegacyGL.png",
+   "saved": true,
+   "result": "rendered"
+  },
+  {
+   "scene": "texture_quality_nearest",
+   "pipeline": "DrawList",
+   "active_pipeline": "1",
+   "png": "texture_quality_nearest-DrawList.png",
+   "saved": true,
+   "result": "rendered"
+  }
+ ],
+ "gl": {
+  "version": [
+   4,
+   6
+  ],
+  "profile": "OpenGLContextProfile.CompatibilityProfile"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "label": "crash-01",
+ "builds": {
+  "main-stock": {
+   "python": "F:/fc-linkicon/build/bin/python.exe",
+   "family": "main"
+  },
+  "fc263-installed": {
+   "python": "C:/Program Files/FreeCAD 26.3/bin/python.exe",
+   "family": "fc263"
+  },
+  "sb-A-coin403": {
+   "python": "D:/FreeCAD-coin-sandbox/A-stock-4.0.3/bin/python.exe",
+   "family": "sandbox"
+  },
+  "sb-B-master": {
+   "python": "D:/FreeCAD-coin-sandbox/B-master-cd6377b/bin/python.exe",
+   "family": "sandbox"
+  },
+  "sb-C-pr833": {
+   "python": "D:/FreeCAD-coin-sandbox/C-pr833-on-master/bin/python.exe",
+   "family": "sandbox"
+  },
+  "sb-F-v3": {
+   "python": "D:/FreeCAD-coin-sandbox/F-pr833-multiunit-v3/bin/python.exe",
+   "family": "sandbox"
+  },
+  "sb-W2-codex": {
+   "python": "D:/FreeCAD-coin-sandbox/W2-codex-gA/bin/python.exe",
+   "family": "sandbox-weekly"
+  },
+  "retained": {
+   "python": "F:/Introspections/research/coin3d_upstream_alignment_2026-11-06/combined/runtime/bin/python.exe",
+   "family": "retained",
+   "pipelines": [
+    "LegacyGL",
+    "DrawList"
+   ]
+  }
+ },
+ "cases": {
+  "pass": "pass",
+  "nopass": "nopass"
+ },
+ "env": {},
+ "probe": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\crash_probe.py"
+}

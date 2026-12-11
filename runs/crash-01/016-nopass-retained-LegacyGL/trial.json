@@ -1,0 +1,10 @@
+{
+ "env": {},
+ "run_dir": "F:\\Introspections\\research\\coin3d_hard_scene_2026-12-10\\runs\\crash-01\\016-nopass-retained-LegacyGL",
+ "build": "retained",
+ "family": "retained",
+ "case": "nopass",
+ "features": "nopass",
+ "pipeline": "LegacyGL",
+ "case_name": "nopass"
+}

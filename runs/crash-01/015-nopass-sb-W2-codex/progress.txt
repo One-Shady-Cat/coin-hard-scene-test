@@ -1,0 +1,12 @@
+start
+document
+no pass (control)
+initial frames
+select group
+preselect face
+select face
+transparency
+sketch edit
+sketch edit closed
+placement drag
+done

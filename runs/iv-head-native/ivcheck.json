@@ -1,0 +1,93 @@
+{
+ "iv-head-native/annotation_in_texture_pass/LegacyGL": {
+  "verdict": "FAIL",
+  "problems": [
+   "hazard: annotation inside the texture pass not drawn (0 cyan pixels)"
+  ],
+  "counts": {
+   "green": 2400
+  }
+ },
+ "iv-head-native/annotation_in_texture_pass/DrawList": {
+  "verdict": "FAIL",
+  "problems": [
+   "scene texture: 0 green pixels",
+   "hazard: annotation inside the texture pass not drawn (0 cyan pixels)"
+  ],
+  "counts": {}
+ },
+ "iv-head-native/annotation_on_top/LegacyGL": {
+  "verdict": "PASS",
+  "problems": [],
+  "counts": {
+   "orange": 800
+  }
+ },
+ "iv-head-native/annotation_on_top/DrawList": {
+  "verdict": "FAIL",
+  "problems": [
+   "annotation: not drawn on top (0 orange pixels)"
+  ],
+  "counts": {}
+ },
+ "iv-head-native/environment_ambient/LegacyGL": {
+  "verdict": "PASS",
+  "problems": [],
+  "counts": {
+   "purple": 10000,
+   "env_magenta": 10000
+  }
+ },
+ "iv-head-native/environment_ambient/DrawList": {
+  "verdict": "FAIL",
+  "problems": [
+   "environment: SoEnvironment ambient not applied (0 magenta pixels)"
+  ],
+  "counts": {}
+ },
+ "iv-head-native/scene_texture/LegacyGL": {
+  "verdict": "PASS",
+  "problems": [],
+  "counts": {
+   "green": 2400
+  }
+ },
+ "iv-head-native/scene_texture/DrawList": {
+  "verdict": "FAIL",
+  "problems": [
+   "scene texture: 0 green pixels"
+  ],
+  "counts": {}
+ },
+ "iv-head-native/shadow/LegacyGL": {
+  "verdict": "FAIL",
+  "problems": [
+   "shadow: no shadow on the ground (dark fraction 0.0000)"
+  ],
+  "counts": {
+   "yellow_lit": 364800
+  }
+ },
+ "iv-head-native/shadow/DrawList": {
+  "verdict": "FAIL",
+  "problems": [
+   "shadow: ground not drawn (0 yellow pixels)"
+  ],
+  "counts": {}
+ },
+ "iv-head-native/texture_quality_nearest/LegacyGL": {
+  "verdict": "PASS",
+  "problems": [],
+  "counts": {
+   "red": 6400,
+   "blue": 6400
+  }
+ },
+ "iv-head-native/texture_quality_nearest/DrawList": {
+  "verdict": "FAIL",
+  "problems": [
+   "texture: checker missing (red 0, blue 0)"
+  ],
+  "counts": {}
+ }
+}
